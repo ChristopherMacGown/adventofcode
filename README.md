@@ -1,4 +1,0 @@
-# adventofcode
-
-
-ChristopherMacGown/crooked-island
